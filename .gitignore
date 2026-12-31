@@ -52,3 +52,5 @@ backups/
 
 # Runtime state
 data/supervision.jsonl
+.vercel
+.env*

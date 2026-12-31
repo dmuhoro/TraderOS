@@ -1,4 +1,6 @@
 {
+  "framework": null,
+  "outputDirectory": "src/traderos/interfaces/api/dashboard",
   "cleanUrls": true,
   "trailingSlash": true,
   "rewrites": [
